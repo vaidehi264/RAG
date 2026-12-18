@@ -3,7 +3,6 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_openai import OpenAIEmbeddings
 from pymongo import MongoClient
 
-api_key = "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"
 
 loader = TextLoader("example.txt")
 document = loader.load()
@@ -17,7 +16,6 @@ print(docs)
 embeddings = OpenAIEmbeddings(api_key = api_key)
 
 
-Client = MongoClient("mongodb+srv://vaidehi26:vaidehi2611@cluster-1.gduafj5.mongodb.net/?appName=Cluster0")
 
 
 db = Client["LDRPag"]
